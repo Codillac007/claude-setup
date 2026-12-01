@@ -1,21 +1,21 @@
 {
- "started_utc": "2026-11-28T03:30:46Z",
+ "started_utc": "2026-12-01T09:53:47Z",
  "steps": [
   "core 55, s&p 494",
   "yfinance 5y: 54/55 in 7s",
-  "yfinance 1y: 494/494 in 49s",
+  "yfinance 1y: 494/494 in 50s",
   "after fallbacks: 548/549 in 50s"
  ],
  "errors": {
   "yahoo_chart": [
-   "NVDA: HTTPError: HTTP Error 429: Too Many Requests",
-   "NVDA: HTTPError: HTTP Error 429: Too Many Requests"
+   "XLK: HTTPError: HTTP Error 429: Too Many Requests",
+   "XLK: HTTPError: HTTP Error 429: Too Many Requests"
   ]
  },
  "ok": true,
- "session_date": "2026-11-27",
+ "session_date": "2026-11-30",
  "count": 548,
  "missing": 1,
- "seconds": 50,
- "finished_utc": "2026-11-28T03:31:37Z"
+ "seconds": 51,
+ "finished_utc": "2026-12-01T09:54:39Z"
 }
