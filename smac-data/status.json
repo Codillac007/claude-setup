@@ -1,16 +1,21 @@
 {
- "started_utc": "2026-12-03T21:10:12Z",
+ "started_utc": "2026-12-04T10:37:30Z",
  "steps": [
   "core 55, s&p 494",
-  "yfinance 5y: 55/55 in 7s",
-  "yfinance 1y: 494/494 in 47s",
-  "after fallbacks: 549/549 in 47s"
+  "yfinance 5y: 54/55 in 7s",
+  "yfinance 1y: 494/494 in 45s",
+  "after fallbacks: 548/549 in 46s"
  ],
- "errors": {},
+ "errors": {
+  "yahoo_chart": [
+   "RIVN: HTTPError: HTTP Error 429: Too Many Requests",
+   "RIVN: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
+ },
  "ok": true,
  "session_date": "2026-12-03",
- "count": 549,
- "missing": 0,
- "seconds": 48,
- "finished_utc": "2026-12-03T21:11:00Z"
+ "count": 548,
+ "missing": 1,
+ "seconds": 47,
+ "finished_utc": "2026-12-04T10:38:18Z"
 }
