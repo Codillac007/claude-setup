@@ -1,16 +1,16 @@
 {
- "started_utc": "2026-12-16T09:29:12Z",
+ "started_utc": "2026-12-16T09:37:25Z",
  "steps": [
   "core 55, s&p 494",
-  "yfinance 5y: 55/55 in 7s",
-  "yfinance 1y: 494/494 in 39s",
-  "after fallbacks: 549/549 in 39s"
+  "yfinance 5y: 55/55 in 5s",
+  "yfinance 1y: 494/494 in 36s",
+  "after fallbacks: 549/549 in 36s"
  ],
  "errors": {},
  "ok": true,
  "session_date": "2026-12-14",
  "count": 549,
  "missing": 0,
- "seconds": 40,
- "finished_utc": "2026-12-16T09:29:52Z"
+ "seconds": 37,
+ "finished_utc": "2026-12-16T09:38:02Z"
 }
