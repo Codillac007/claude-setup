@@ -1,16 +1,21 @@
 {
- "started_utc": "2026-12-16T09:37:25Z",
+ "started_utc": "2026-12-17T01:45:46Z",
  "steps": [
   "core 55, s&p 494",
-  "yfinance 5y: 55/55 in 5s",
-  "yfinance 1y: 494/494 in 36s",
-  "after fallbacks: 549/549 in 36s"
+  "yfinance 5y: 54/55 in 6s",
+  "yfinance 1y: 494/494 in 42s",
+  "after fallbacks: 548/549 in 42s"
  ],
- "errors": {},
+ "errors": {
+  "yahoo_chart": [
+   "BOTZ: HTTPError: HTTP Error 429: Too Many Requests",
+   "BOTZ: HTTPError: HTTP Error 429: Too Many Requests"
+  ]
+ },
  "ok": true,
- "session_date": "2026-12-14",
- "count": 549,
- "missing": 0,
- "seconds": 37,
- "finished_utc": "2026-12-16T09:38:02Z"
+ "session_date": "2026-12-16",
+ "count": 548,
+ "missing": 1,
+ "seconds": 43,
+ "finished_utc": "2026-12-17T01:46:30Z"
 }
